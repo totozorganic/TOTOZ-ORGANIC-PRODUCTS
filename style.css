@@ -2,3 +2,298 @@
 @media(max-width:850px){.site-header{padding:0 5%;height:75px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:74px;left:0;right:0;background:white;padding:20px 6% 25px;box-shadow:0 12px 20px #0001;flex-direction:column;align-items:stretch;gap:17px}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{padding:55px 7%;gap:35px;grid-template-columns:1fr 1fr}.hero-image{height:350px}.section{padding:70px 7%}.page-hero{padding:55px 7%;gap:5%}.page-hero-image{height:320px}.feature-copy{padding:45px 9%}.gallery-grid img{height:250px}.benefits-section{padding:65px 7%}}
 @media(max-width:620px){.hero{grid-template-columns:1fr;padding:55px 7% 65px}.hero h1{font-size:48px}.hero-visual{max-width:390px;margin-top:15px}.hero-image{height:360px}.round-stamp{right:-8px}.trust-strip{gap:20px;justify-content:space-around;padding:22px 5%}.trust-strip>div{gap:7px}.trust-strip b{font-size:20px}.trust-strip span{font-size:9px}.section-heading{display:block}.section-heading>p{margin-top:15px}.product-grid,.feature-band,.page-hero,.detail-layout,.howto,.about-layout{grid-template-columns:1fr}.product-photo{height:330px}.feature-image{min-height:280px;height:280px}.feature-copy{padding:48px 8%}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid img{height:230px}.page-hero{padding:55px 7%}.page-hero-image{height:340px;max-width:430px;margin:auto}.detail-layout{gap:35px}.detail-image img{max-height:450px}.benefit-grid{grid-template-columns:1fr 1fr}.howto{gap:25px}.about-layout{gap:30px}.contact-grid{grid-template-columns:1fr}.contact-card{padding:27px}.footer-links{gap:15px;flex-wrap:wrap}.hero-actions{gap:18px;flex-wrap:wrap}}
 @media(max-width:390px){.hero h1{font-size:42px}.benefit-grid{grid-template-columns:1fr}.trust-strip span{font-size:8px}.gallery-grid{grid-template-columns:1fr}}
+
+/* =================================
+   TOTO'Z - RESPONSIVE DESIGN UPDATE
+   ================================= */
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body,
+main,
+section,
+footer {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Desktop image improvements */
+
+.product-card > img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.about-layout > img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+.page-hero-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.detail-image img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.closing-cta,
+.footer {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  .section {
+    padding: 65px 6%;
+  }
+
+  .product-card > img {
+    height: 300px;
+  }
+
+  .about-layout > img {
+    height: 350px;
+  }
+
+  .gallery-grid img {
+    height: 230px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 620px) {
+
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .site-header {
+    width: 100%;
+    height: 68px;
+    padding: 0 18px;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 21px;
+  }
+
+  .brand strong {
+    font-size: 22px;
+  }
+
+  .hero {
+    padding: 38px 6% 45px;
+    gap: 25px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .hero-image {
+    height: 280px;
+  }
+
+  .hero-visual {
+    max-width: 100%;
+  }
+
+  .section {
+    width: 100%;
+    padding: 48px 6%;
+  }
+
+  .section-heading h2,
+  .detail-copy h2,
+  .feature-copy h2,
+  .howto h2 {
+    font-size: 32px;
+  }
+
+  /* Product pictures */
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .product-photo {
+    height: 245px;
+  }
+
+  .product-card > img {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    padding: 20px;
+  }
+
+  .product-info h3 {
+    font-size: 23px;
+  }
+
+  /* About Us picture */
+
+  .about-layout {
+    width: 100%;
+    gap: 25px;
+  }
+
+  .about-layout > img {
+    width: 100%;
+    height: 260px;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  .about-layout h2 {
+    font-size: 32px;
+  }
+
+  .about-layout p {
+    font-size: 13px;
+  }
+
+  /* Product detail pictures */
+
+  .page-hero {
+    padding: 42px 6%;
+  }
+
+  .page-hero-image {
+    width: 100%;
+    height: 260px;
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  .detail-image img {
+    width: 100%;
+    height: 280px;
+    max-height: 280px;
+    object-fit: cover;
+  }
+
+  /* Other images */
+
+  .feature-image,
+  .feature-image img {
+    width: 100%;
+    height: 240px;
+    min-height: 240px;
+    object-fit: cover;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .gallery-grid img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+  }
+
+  /* Contact cards */
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .contact-card {
+    padding: 24px;
+  }
+
+  /* Closing section and footer */
+
+  .closing-cta {
+    width: 100%;
+    padding: 48px 18px;
+  }
+
+  .closing-cta h2 {
+    font-size: 31px;
+  }
+
+  .footer {
+    width: 100%;
+    padding: 38px 15px 25px;
+  }
+
+  .footer-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    right: 15px;
+    bottom: 15px;
+  }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 390px) {
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .product-card > img {
+    height: 220px;
+  }
+
+  .about-layout > img {
+    height: 230px;
+  }
+
+  .page-hero-image {
+    height: 230px;
+  }
+
+  .gallery-grid img {
+    height: 145px;
+  }
+
+  .closing-cta h2 {
+    font-size: 27px;
+  }
+}
+
